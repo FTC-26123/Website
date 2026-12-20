@@ -1,4 +1,4 @@
-import { Globe, MapPin } from "lucide-react";
+import { Mail, MapPin } from "lucide-react";
 import ftcScoutIcon from "@/assets/ftcscout-icon.png";
 import firstIcon from "@/assets/first-icon.png";
 import { Button } from "@/components/ui/button";
@@ -32,17 +32,15 @@ const ContactSection = () => {
             <div className="space-y-4">
               <div className="flex items-center gap-4">
                 <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center">
-                  <Globe className="w-5 h-5 text-primary" />
+                  <Mail className="w-5 h-5 text-primary" />
                 </div>
                 <div>
-                  <p className="text-sm text-muted-foreground">Website</p>
+                  <p className="text-sm text-muted-foreground">Email</p>
                   <a
-                    href="https://beyondpi.org"
-                    target="_blank"
-                    rel="noopener noreferrer"
+                    href="mailto:info@beyondpi.org"
                     className="text-foreground font-medium hover:text-primary transition-colors"
                   >
-                    beyondpi.org
+                    info@beyondpi.org
                   </a>
                 </div>
               </div>
