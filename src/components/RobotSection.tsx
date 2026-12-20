@@ -1,4 +1,4 @@
-import robotImage from "@/assets/robot-2025.png";
+import robotImage from "@/assets/robot-2026.jpeg.asset.json";
 
 const RobotSection = () => {
   return <section id="robot" className="py-24 px-4 bg-secondary">
@@ -22,8 +22,8 @@ const RobotSection = () => {
           <div className="bg-card rounded-3xl p-8 shadow-lg">
             <div className="aspect-square rounded-2xl bg-muted flex items-center justify-center overflow-hidden">
               <img 
-                src={robotImage} 
-                alt="Beyond PI-26123 Robot for DECODE Season 2025-2026" 
+                src={robotImage.url}
+                alt="Beyond Pi #26123 robot for the 2026-2027 season"
                 className="w-full h-full object-contain"
               />
             </div>
@@ -33,11 +33,11 @@ const RobotSection = () => {
           <div className="space-y-6">
             <div className="bg-card rounded-2xl p-6 shadow-md">
               <h3 className="font-display text-xl font-bold text-foreground mb-3">
-                Season 2025-2026
+                Season 2026-2027
               </h3>
               <p className="text-muted-foreground">
-                Our robot is designed for the DECODE challenge, featuring 
-                specialized mechanisms for quick intake and outtake cycles.
+                Our newest robot combines a camera-aimed turret with an underhand
+                shooter and a PID-controlled drivetrain.
               </p>
             </div>
 
@@ -47,7 +47,7 @@ const RobotSection = () => {
                 <p className="text-muted-foreground text-sm">Max Size</p>
               </div>
               <div className="bg-card rounded-2xl p-6 shadow-md text-center">
-                <p className="text-3xl font-display font-bold text-primary">31 lbs</p>
+                <p className="text-3xl font-display font-bold text-primary">34 lbs</p>
                 <p className="text-muted-foreground text-sm">Weight</p>
               </div>
             </div>
@@ -57,10 +57,10 @@ const RobotSection = () => {
                 Key Features
               </h3>
               <ul className="space-y-2 text-primary-foreground/90">
-                <li>• Efficient Intake</li>
-                <li>• Ability to shoot from both near and far zones</li>
-                <li>• Quick Immediate Cycles </li>
-                <li>• High Scoring Autonomous Codes</li>
+                <li>• Turret Shooter</li>
+                <li>• Underhand Shooter</li>
+                <li>• PID Drivetrain</li>
+                <li>• Camera Turret Aiming</li>
               </ul>
             </div>
           </div>
