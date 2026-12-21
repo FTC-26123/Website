@@ -14,33 +14,33 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
-    --background: 32 97.6744% 83.1373%;
-    --foreground: 0 0% 9%;
+    --background: 36 70% 97%;
+    --foreground: 205 90% 13%;
 
-    --card: 0 0% 98%;
-    --card-foreground: 0 0% 9%;
+    --card: 36 100% 99%;
+    --card-foreground: 205 90% 13%;
 
-    --popover: 0 0% 89%;
-    --popover-foreground: 0 0% 9%;
+    --popover: 36 100% 99%;
+    --popover-foreground: 205 90% 13%;
 
-    --primary: 20 90% 48%;
-    --primary-foreground: 33 100% 96%;
+    --primary: 24 100% 63%;
+    --primary-foreground: 205 90% 13%;
 
-    --secondary: 40 13% 75%;
-    --secondary-foreground: 0 0% 98%;
+    --secondary: 30 75% 92%;
+    --secondary-foreground: 205 90% 13%;
 
-    --muted: 0 0% 63%;
-    --muted-foreground: 0 0% 9%;
+    --muted: 32 40% 90%;
+    --muted-foreground: 205 25% 34%;
 
-    --accent: 47 100% 96%;
-    --accent-foreground: 37 92% 50%;
+    --accent: 24 100% 91%;
+    --accent-foreground: 205 90% 13%;
 
     --destructive: 0 72% 50%;
     --destructive-foreground: 0 85% 97%;
 
-    --border: 0 0% 83%;
-    --input: 0 0% 83%;
-    --ring: 20 90% 48%;
+    --border: 30 30% 84%;
+    --input: 30 30% 84%;
+    --ring: 205 90% 13%;
 
     --radius: 0.75rem;
 
@@ -174,4 +174,21 @@ All colors MUST be HSL.
   body {
     @apply bg-background text-foreground;
   }
+}
+@layer components {
+  .hero-tint {
+    background: linear-gradient(105deg, hsl(var(--primary) / 0.96), hsl(var(--primary) / 0.82));
+  }
+  .hero-logo-frame {
+    padding: 12px;
+    border: 1px solid hsl(var(--card) / 0.65);
+    border-radius: 2rem;
+    background: hsl(var(--card) / 0.25);
+    box-shadow: 0 24px 65px hsl(var(--foreground) / 0.14);
+  }
+  .member-card h3 { font-size: 1.5rem; letter-spacing: -0.03em; }
+}
+@layer base {
+  section[id] { scroll-margin-top: 6rem; }
+  h1, h2, h3 { letter-spacing: -0.035em; }
 }

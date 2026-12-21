@@ -6,6 +6,8 @@ import teamAshish from "@/assets/team-ashish.png";
 import teamSrihan from "@/assets/team-srihan.png";
 import teamDeepam from "@/assets/team-deepam.png";
 import teamSatvik from "@/assets/team-satvik.png";
+import teamAayan from "@/assets/team-aayan.jpg.asset.json";
+import teamJohn from "@/assets/team-john.jpg.asset.json";
 
 const teamMembers = [
   {
@@ -32,6 +34,16 @@ const teamMembers = [
     name: "Satvik",
     description: "Hello, my name is Satvik, and I go to McNeil High School. I joined FTC to gain more knowledge about working as a team. I have 5 years of experience in FLL, and I wanted to take the next step. I enjoy playing cello, gaming, and playing with my friends.",
     image: teamSatvik
+  },
+  {
+    name: "Aayan",
+    description: "Hello, my name is Aayan! I'm 15 years old and I go to Round Rock High School. I joined FTC to learn more about robotics, and I feel robots are very fascinating as to how they work! In my free time, I play sports, play chess, and spend time with family and friends.",
+    image: `https://pi26123pi.lovable.app${teamAayan.url}`
+  },
+  {
+    name: "John",
+    description: undefined,
+    image: `https://pi26123pi.lovable.app${teamJohn.url}`
   }
 ];
 

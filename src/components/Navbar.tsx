@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Link, useLocation } from "react-router-dom";
+import BrandLogo from "@/components/BrandLogo";
 
 const navLinks = [
   { href: "#about", label: "About", isSection: true },
@@ -36,18 +37,18 @@ const Navbar = () => {
     setIsMobileMenuOpen(false);
   };
 
-  const showSolidNav = isScrolled || !isHomePage;
+  const showSolidNav = true;
 
   return (
     <nav 
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         showSolidNav
-          ? "bg-card/95 backdrop-blur-sm shadow-md" 
+          ? "bg-card/95 backdrop-blur-md border-b border-border shadow-sm" 
           : "bg-transparent"
       }`}
     >
       <div className="max-w-6xl mx-auto px-4">
-        <div className="flex items-center justify-between h-16">
+        <div className="flex items-center justify-between h-20">
           {/* Logo */}
           <Link 
             to="/"
@@ -56,9 +57,10 @@ const Navbar = () => {
                 window.scrollTo({ top: 0, behavior: 'smooth' });
               }
             }}
-            className="flex items-center gap-2"
+            className="flex items-center gap-3"
           >
-            <span className={`font-display text-xl font-bold ${showSolidNav ? 'text-primary' : 'text-primary-foreground'}`}>
+            <BrandLogo className="w-12 h-12 rounded-lg" />
+            <span className={`font-display text-xl font-bold ${showSolidNav ? 'text-foreground' : 'text-primary-foreground'}`}>
               Beyond Pi
             </span>
             <span className={`text-xs font-mono ${showSolidNav ? 'text-muted-foreground' : 'text-primary-foreground/70'}`}>
@@ -67,7 +69,7 @@ const Navbar = () => {
           </Link>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center gap-8">
+          <div className="hidden lg:flex items-center gap-6">
             {navLinks.map((link) => (
               link.isSection ? (
                 <button
@@ -112,7 +114,10 @@ const Navbar = () => {
 
           {/* Mobile Menu Button */}
           <button 
-            className={`md:hidden ${showSolidNav ? 'text-foreground' : 'text-primary-foreground'}`}
+            type="button"
+            aria-label={isMobileMenuOpen ? "Close menu" : "Open menu"}
+            aria-expanded={isMobileMenuOpen}
+            className={`lg:hidden ${showSolidNav ? 'text-foreground' : 'text-primary-foreground'}`}
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
           >
             {isMobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -121,7 +126,7 @@ const Navbar = () => {
 
         {/* Mobile Menu */}
         {isMobileMenuOpen && (
-          <div className="md:hidden py-4 bg-card rounded-b-2xl shadow-lg">
+          <div className="lg:hidden py-4 bg-card rounded-b-2xl shadow-lg">
             <div className="flex flex-col gap-2 px-4">
               {navLinks.map((link) => (
                 link.isSection ? (

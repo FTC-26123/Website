@@ -1,4 +1,5 @@
 import { Heart, Users, Lightbulb, Target } from "lucide-react";
+import BrandLogo from "@/components/BrandLogo";
 
 const values = [
   {
@@ -58,7 +59,7 @@ const AboutSection = () => {
               </p>
             </div>
             <div className="bg-secondary rounded-2xl p-8 text-center">
-              <div className="text-6xl mb-4">π</div>
+              <BrandLogo className="w-44 h-44 mx-auto mb-5 rounded-2xl" />
               <p className="text-foreground font-display text-xl font-bold">
                 Going Beyond Limits
               </p>
