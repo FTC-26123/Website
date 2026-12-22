@@ -43,7 +43,7 @@ const Navbar = () => {
     <nav 
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         showSolidNav
-          ? "bg-card/95 backdrop-blur-md border-b border-border shadow-sm" 
+          ? "bg-card border-b border-border shadow-sm site-nav" 
           : "bg-transparent"
       }`}
     >
@@ -126,7 +126,7 @@ const Navbar = () => {
 
         {/* Mobile Menu */}
         {isMobileMenuOpen && (
-          <div className="lg:hidden py-4 bg-card rounded-b-2xl shadow-lg">
+          <div className="lg:hidden py-4 bg-card rounded-b-2xl shadow-lg menu-enter">
             <div className="flex flex-col gap-2 px-4">
               {navLinks.map((link) => (
                 link.isSection ? (

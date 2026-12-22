@@ -9,6 +9,7 @@ import Sponsorship from "./pages/Sponsorship";
 import MeetTheTeam from "./pages/MeetTheTeam";
 import PastSeasons from "./pages/PastSeasons";
 import NotFound from "./pages/NotFound";
+import SiteMotion from "./components/SiteMotion";
 
 const queryClient = new QueryClient();
 
@@ -18,6 +19,7 @@ const App = () => (
       <Toaster />
       <Sonner />
       <BrowserRouter>
+        <SiteMotion />
         <Routes>
           <Route path="/" element={<Index />} />
           <Route path="/outreach" element={<Outreach />} />

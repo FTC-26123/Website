@@ -183,7 +183,7 @@ All colors MUST be HSL.
     padding: 12px;
     border: 1px solid hsl(var(--card) / 0.65);
     border-radius: 2rem;
-    background: hsl(var(--card) / 0.25);
+    background: hsl(var(--primary));
     box-shadow: 0 24px 65px hsl(var(--foreground) / 0.14);
   }
   .member-card h3 { font-size: 1.5rem; letter-spacing: -0.03em; }
@@ -191,4 +191,50 @@ All colors MUST be HSL.
 @layer base {
   section[id] { scroll-margin-top: 6rem; }
   h1, h2, h3 { letter-spacing: -0.035em; }
+}
+
+@layer components {
+  [data-reveal] {
+    transition: opacity 650ms ease, translate 650ms cubic-bezier(0.22, 1, 0.36, 1);
+    transition-delay: var(--reveal-delay, 0ms);
+  }
+  [data-reveal="pending"] { opacity: 0; translate: 0 22px; }
+  [data-reveal="visible"] { opacity: 1; translate: 0 0; }
+  main { animation: page-enter 450ms ease-out both; }
+  .hero-copy > * { animation: content-enter 700ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+  .hero-copy > :nth-child(2) { animation-delay: 70ms; }
+  .hero-copy > :nth-child(3) { animation-delay: 140ms; }
+  .hero-copy > :nth-child(4) { animation-delay: 210ms; }
+  .hero-copy > :nth-child(5) { animation-delay: 280ms; }
+  .hero-logo-enter { animation: content-enter 850ms 180ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+  .menu-enter { animation: content-enter 250ms ease-out both; }
+  .member-card > div {
+    transition: transform 350ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 350ms ease;
+  }
+  .member-card img { transition: transform 650ms cubic-bezier(0.22, 1, 0.36, 1); }
+  .site-nav a, .site-nav button, a.inline-flex, button.inline-flex {
+    transition: color 250ms ease, background-color 250ms ease, transform 250ms ease, box-shadow 250ms ease;
+  }
+  @media (hover: hover) {
+    .member-card:hover > div:first-child { transform: translateY(-4px); box-shadow: 0 14px 28px hsl(var(--foreground) / 0.1); }
+    .member-card:hover img { transform: scale(1.025); }
+    a.inline-flex:hover, button.inline-flex:hover { transform: translateY(-2px); }
+  }
+  a.inline-flex:active, button.inline-flex:active { transform: translateY(0) scale(0.98); }
+}
+
+@keyframes page-enter { from { opacity: 0; } to { opacity: 1; } }
+@keyframes content-enter { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0ms !important;
+    scroll-behavior: auto !important;
+  }
+  [data-reveal] { opacity: 1 !important; translate: none !important; }
 }

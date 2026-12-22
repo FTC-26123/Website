@@ -22,7 +22,7 @@ const RobotSection = () => {
           <div className="bg-card rounded-3xl p-8 shadow-lg">
             <div className="aspect-square rounded-2xl bg-muted flex items-center justify-center overflow-hidden">
               <img 
-                src={`https://pi26123pi.lovable.app${robotImage.url}`}
+                src={`https://beyond-pi-website.lovable.app${robotImage.url}`}
                 alt="Beyond Pi #26123 robot for the 2026-2027 season"
                 className="w-full h-full object-contain"
               />

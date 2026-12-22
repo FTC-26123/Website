@@ -26,7 +26,7 @@ const HeroSection = () => {
 
       {/* Content */}
       <div className="relative z-10 px-6 max-w-6xl mx-auto w-full grid lg:grid-cols-2 gap-12 items-center">
-        <div className="text-center lg:text-left">
+        <div className="text-center lg:text-left hero-copy">
         <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-card/80 border border-foreground/10 mb-8">
           <span className="text-sm font-semibold text-foreground tracking-widest uppercase">FTC Robotics Team · #26123</span>
         </div>
@@ -61,7 +61,7 @@ const HeroSection = () => {
           </Button>
         </div>
         </div>
-        <div className="hero-logo-frame w-full max-w-md mx-auto rotate-3">
+        <div className="hero-logo-frame w-full max-w-md mx-auto hero-logo-enter">
           <BrandLogo className="w-full rounded-3xl shadow-xl" />
         </div>
       </div>
