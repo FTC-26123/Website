@@ -22,12 +22,21 @@ const outreachEvents = [
     ]
   },
   {
-    title: "Robotics to Ukraine",
+    title: "Mentoring at Ann Richards School For Young Women Leaders",
     bulletPoints: [
-      "Rookie team support",
-      "Technical guidance sessions",
-      "Strategy workshops",
-      "Resource sharing"
+      "Introduce students to FTC and hands-on robotics",
+      "Guide students through robot design and building",
+      "Support coding skills and problem-solving",
+      "Encourage teamwork and confidence in STEM"
+    ]
+  },
+  {
+    title: "FTC Youtube Channel",
+    bulletPoints: [
+      "Share robot demonstrations and season updates",
+      "Explain FTC coding and building concepts",
+      "Offer tips for teams getting started in robotics",
+      "Highlight teamwork and lessons learned along the way"
     ]
   }
 ];
