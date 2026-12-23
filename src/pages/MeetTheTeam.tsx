@@ -72,7 +72,7 @@ const MeetTheTeam = () => {
                 description={member.description}
                 imagePlaceholder={member.image ? (
                   <img 
-                    src={member.image} 
+                    src={`https://beyond-pi-website.lovable.app${member.image}`} 
                     alt={member.name} 
                     className="w-full h-full object-cover object-top rounded-xl"
                   />
