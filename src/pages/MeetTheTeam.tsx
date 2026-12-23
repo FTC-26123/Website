@@ -45,7 +45,7 @@ const teamMembers = [
     description: "Hello, my name is John, and I go to Round Rock High School. I joined FTC to improve my coding skills, and to learn about building a bot, as well as doing CAD. In my free time, I code and spend time with family and friends.",
     image: teamJohn.url
   }
-];
+].sort((a, b) => a.name.localeCompare(b.name, "en"));
 
 const MeetTheTeam = () => {
   return (
