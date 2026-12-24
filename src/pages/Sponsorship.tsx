@@ -1,6 +1,7 @@
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { Button } from "@/components/ui/button";
+import gobildaLogo from "@/assets/gobilda-logo.svg.asset.json";
 
 const sponsorshipTiers = [
   {
@@ -66,7 +67,12 @@ const Sponsorship = () => {
               Our Sponsors
             </h2>
             <div className="max-w-md mx-auto bg-card border border-border rounded-2xl p-8 shadow-md text-center">
-              <p className="text-sm font-semibold uppercase tracking-wider text-primary mb-3">Team Sponsor</p>
+              <p className="text-sm font-semibold uppercase tracking-wider text-primary mb-3">In Kind Sponsor</p>
+              <img
+                src={`https://beyond-pi-website.lovable.app${gobildaLogo.url}`}
+                alt="goBILDA logo"
+                className="w-56 h-24 object-contain mx-auto mb-4"
+              />
               <h3 className="text-3xl font-bold text-foreground mb-4">goBILDA</h3>
               <p className="text-muted-foreground mb-6">Thank you for supporting Beyond Pi!</p>
               <Button variant="outline" asChild>
