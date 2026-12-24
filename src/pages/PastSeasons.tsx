@@ -3,7 +3,7 @@ import Footer from "@/components/Footer";
 import pastRobot2024 from "@/assets/past-robot-2024.png";
 import pastRobot2025 from "@/assets/robot-2025.png";
 const PastSeasons = () => {
-  return <div className="min-h-screen bg-background text-foreground font-body">
+  return <div className="public-page min-h-screen bg-background text-foreground font-body">
       <Navbar />
       <main className="pt-24 pb-16">
         <div className="container mx-auto px-4">

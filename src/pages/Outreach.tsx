@@ -43,7 +43,7 @@ const outreachEvents = [
 
 const Outreach = () => {
   return (
-    <div className="min-h-screen bg-background text-foreground font-body">
+    <div className="public-page min-h-screen bg-background text-foreground font-body">
       <Navbar />
       <main className="pt-24 pb-16">
         <div className="container mx-auto px-4">
@@ -53,7 +53,7 @@ const Outreach = () => {
               Our <span className="text-primary">Outreach</span>
             </h1>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              We're committed to inspiring the next generation of innovators through community engagement and STEM education.
+              Sharing what we learn, from mentoring other teams to explaining our robot.
             </p>
           </div>
           

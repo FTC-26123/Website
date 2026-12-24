@@ -1,97 +1,19 @@
-import { Heart, Users, Lightbulb, Target } from "lucide-react";
-import BrandLogo from "@/components/BrandLogo";
+import { Link } from "react-router-dom";
+import { ArrowUpRight } from "lucide-react";
 
-const values = [
-  {
-    icon: Heart,
-    title: "Passion",
-    description: "We love what we do and it shows in everything we build.",
-  },
-  {
-    icon: Users,
-    title: "Teamwork",
-    description: "Together we achieve more than we ever could alone.",
-  },
-  {
-    icon: Lightbulb,
-    title: "Creativity",
-    description: "We think outside the box to solve complex challenges.",
-  },
-  {
-    icon: Target,
-    title: "Dedication",
-    description: "We put in the work to make our ideas come to life.",
-  },
-];
-
-const AboutSection = () => {
-  return (
-    <section id="about" className="py-24 px-4 bg-background">
-      <div className="max-w-6xl mx-auto">
-        {/* Section Header */}
-        <div className="text-center mb-16">
-          <span className="text-primary font-semibold text-sm uppercase tracking-wider mb-4 block">
-            Who We Are
-          </span>
-          <h2 className="font-display text-4xl md:text-5xl font-bold text-foreground mb-6">
-            About Beyond Pi
-          </h2>
-          <p className="text-muted-foreground max-w-2xl mx-auto text-lg">
-            We're a FIRST Tech Challenge team building robots 
-            and having fun while giving back to our community
-          </p>
-        </div>
-
-        {/* Story Card */}
-        <div className="bg-card rounded-3xl p-8 md:p-12 shadow-lg mb-16">
-          <div className="grid md:grid-cols-2 gap-8 items-center">
-            <div>
-              <h3 className="font-display text-2xl font-bold text-foreground mb-4">
-                Our Story
-              </h3>
-              <p className="text-muted-foreground leading-relaxed mb-4">
-               Our FTC team was formed when two FLL teams came together, combining our skills, experiences, and friendships into one stronger group. 
-                What started as separate journeys quickly turned into a shared passion for engineering, innovation, and problem-solving.
-              </p>
-              <p className="text-muted-foreground leading-relaxed">
-               United by curiosity and teamwork, we now tackle bigger
-               challenges together and push each other to grow every season.
-              </p>
-            </div>
-            <div className="bg-secondary rounded-2xl p-8 text-center">
-              <BrandLogo className="w-44 h-44 mx-auto mb-5 rounded-2xl" />
-              <p className="text-foreground font-display text-xl font-bold">
-                Going Beyond Limits
-              </p>
-              <p className="text-muted-foreground text-sm mt-2">
-                Team #26123
-              </p>
-            </div>
-          </div>
-        </div>
-
-        {/* Values Grid */}
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-          {values.map((value, index) => (
-            <div 
-              key={index}
-              className="bg-card rounded-2xl p-6 shadow-md hover:shadow-lg transition-shadow text-center"
-            >
-              <div className="w-14 h-14 bg-primary/10 rounded-xl flex items-center justify-center mx-auto mb-4">
-                <value.icon className="w-7 h-7 text-primary" />
-              </div>
-              <h3 className="font-display text-lg font-bold text-foreground mb-2">
-                {value.title}
-              </h3>
-              <p className="text-muted-foreground text-sm">
-                {value.description}
-              </p>
-            </div>
-          ))}
-        </div>
+const AboutSection = () => (
+  <section id="about" className="py-20 md:py-28 px-6 bg-background">
+    <div className="max-w-6xl mx-auto grid md:grid-cols-[1fr_1.3fr] gap-10 md:gap-20">
+      <div>
+        <p className="font-mono text-xs uppercase tracking-widest text-muted-foreground mb-6">01 / Our story</p>
+        <h2 className="font-display text-4xl md:text-6xl font-bold leading-[1.05]">Two FLL teams.<br />One next step.</h2>
       </div>
-    </section>
-  );
-};
-
+      <div className="md:pt-10">
+        <p className="text-xl md:text-2xl leading-relaxed mb-6">Beyond Pi started when two FIRST LEGO League teams came together to take on FIRST Tech Challenge.</p>
+        <p className="text-muted-foreground text-lg leading-relaxed mb-8">Now we design, code, and build a competition robot together. Outside the field, we share what we learn through mentoring and robotics outreach.</p>
+        <Link to="/outreach" className="inline-flex items-center gap-3 font-semibold border-b border-foreground pb-2">Explore our outreach <ArrowUpRight className="w-4 h-4" /></Link>
+      </div>
+    </div>
+  </section>
+);
 export default AboutSection;

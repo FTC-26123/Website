@@ -14,11 +14,10 @@ const ContactSection = () => {
             Get In Touch
           </span>
           <h2 className="font-display text-4xl md:text-5xl font-bold text-foreground mb-6">
-            Join Our Team!
+            Let’s talk.
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto text-lg">
-            Want to join Beyond Pi, become a sponsor, or just say hi? 
-            We'd love to hear from you!
+            Questions about our robot, mentoring, or sponsorship? Email the team.
           </p>
         </div>
 
@@ -87,7 +86,7 @@ const ContactSection = () => {
               Become a Sponsor
             </h4>
             <p className="text-primary-foreground/80 mb-6">
-              Help us compete and inspire the next generation of engineers! Your support makes a real difference in our team's ability to innovate and succeed.
+              Support our robot, competition season, and outreach. See how you can help Beyond Pi.
             </p>
             <Button className="w-full bg-primary-foreground text-primary hover:bg-primary-foreground/90 font-semibold py-6 text-lg" asChild>
               <Link to="/sponsorship">Sponsorship Info</Link>
