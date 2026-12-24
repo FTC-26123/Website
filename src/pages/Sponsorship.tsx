@@ -61,6 +61,22 @@ const Sponsorship = () => {
             </p>
           </div>
           
+          <section aria-labelledby="current-sponsors-heading" className="max-w-6xl mx-auto mb-12">
+            <h2 id="current-sponsors-heading" className="text-2xl font-bold text-center mb-6">
+              Our Sponsors
+            </h2>
+            <div className="max-w-md mx-auto bg-card border border-border rounded-2xl p-8 shadow-md text-center">
+              <p className="text-sm font-semibold uppercase tracking-wider text-primary mb-3">Team Sponsor</p>
+              <h3 className="text-3xl font-bold text-foreground mb-4">goBILDA</h3>
+              <p className="text-muted-foreground mb-6">Thank you for supporting Beyond Pi!</p>
+              <Button variant="outline" asChild>
+                <a href="https://www.gobilda.com/" target="_blank" rel="noopener noreferrer">
+                  Visit goBILDA
+                </a>
+              </Button>
+            </div>
+          </section>
+
           {/* Sponsorship Tiers */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto mb-12">
             {sponsorshipTiers.map((tier, index) => (
