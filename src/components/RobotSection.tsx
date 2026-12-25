@@ -30,8 +30,8 @@ const RobotSection = () => {
           </div>
 
           {/* Robot Info */}
-          <div className="space-y-6">
-            <div className="bg-card rounded-2xl p-6 shadow-md">
+          <div className="space-y-5">
+            <div>
               <h3 className="font-display text-xl font-bold text-foreground mb-3">
                 Season 2026-2027
               </h3>
@@ -41,16 +41,16 @@ const RobotSection = () => {
               </p>
             </div>
 
-            <div className="grid grid-cols-2 gap-4">
-              <div className="bg-card rounded-2xl p-6 shadow-md text-center">
-                <p className="text-3xl font-display font-bold text-primary">18"</p>
-                <p className="text-muted-foreground text-sm">Max Size</p>
+            <dl aria-label="Robot specifications" className="grid grid-cols-2 border-y border-foreground/20 py-4">
+              <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1 pr-4">
+                <dt className="text-muted-foreground text-sm">Max Size</dt>
+                <dd className="text-3xl font-display font-bold text-foreground">18"</dd>
               </div>
-              <div className="bg-card rounded-2xl p-6 shadow-md text-center">
-                <p className="text-3xl font-display font-bold text-primary">34 lbs</p>
-                <p className="text-muted-foreground text-sm">Weight</p>
+              <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1 border-l border-foreground/20 pl-4">
+                <dt className="text-muted-foreground text-sm">Weight</dt>
+                <dd className="text-3xl font-display font-bold text-foreground">34 lbs</dd>
               </div>
-            </div>
+            </dl>
 
             <div className="bg-primary rounded-2xl p-6 text-primary-foreground">
               <h3 className="font-display text-xl font-bold mb-2">
