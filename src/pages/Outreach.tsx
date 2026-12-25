@@ -1,6 +1,7 @@
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import InfoCard from "@/components/InfoCard";
+import annRichardsPhoto from "@/assets/ann-richards-mentoring.webp.asset.json";
 
 const outreachEvents = [
   {
@@ -23,6 +24,7 @@ const outreachEvents = [
   },
   {
     title: "Mentoring at Ann Richards School For Young Women Leaders",
+    image: annRichardsPhoto.url,
     bulletPoints: [
       "Introduce students to FTC and hands-on robotics",
       "Guide students through robot design and building",
@@ -64,6 +66,13 @@ const Outreach = () => {
                 key={index}
                 title={event.title}
                 bulletPoints={event.bulletPoints}
+                imagePlaceholder={event.image ? (
+                  <img
+                    src={`https://beyond-pi-website.lovable.app${event.image}`}
+                    alt="Beyond Pi mentoring at Ann Richards School For Young Women Leaders"
+                    className="w-full h-full object-cover"
+                  />
+                ) : undefined}
               />
             ))}
           </div>
