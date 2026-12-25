@@ -1,4 +1,4 @@
 # Current tasks
-- [x] Refresh the homepage with an editorial layout and concise copy.
-- [x] Unify public pages with stronger type, fewer shadows, and cleaner photo layouts.
-- [x] Check desktop and mobile presentation and save changes.
+- [x] Unify page widths, headings, spacing, and buttons.
+- [x] Bring robot, past seasons, contact, and sponsorship into the editorial style.
+- [x] Verify all pages on desktop and mobile.

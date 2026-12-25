@@ -47,12 +47,12 @@ const Outreach = () => {
   return (
     <div className="public-page min-h-screen bg-background text-foreground font-body">
       <Navbar />
-      <main className="pt-24 pb-16">
-        <div className="container mx-auto px-4">
+      <main className="site-main">
+        <div className="site-container">
           {/* Header */}
-          <div className="text-center mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-4">
-              Our <span className="text-primary">Outreach</span>
+          <div className="page-heading">
+            <h1 className="page-title">
+              Our <span>Outreach</span>
             </h1>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
               Sharing what we learn, from mentoring other teams to explaining our robot.

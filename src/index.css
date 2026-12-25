@@ -37,7 +37,7 @@ All colors MUST be HSL.
     --input: 30 30% 84%;
     --ring: 205 90% 13%;
 
-    --radius: 0.75rem;
+    --radius: 0.125rem;
 
     --chart-1: 27 95% 60%;
 
@@ -65,7 +65,7 @@ All colors MUST be HSL.
 
     --sidebar-ring: 20 90% 48%;
 
-    --font-sans: 'Roboto', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif;
+    --font-sans: 'DM Sans', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif;
 
     --font-serif: 'Libre Caslon Text', ui-serif, Georgia, Cambria, 'Times New Roman', Times, serif;
 
@@ -145,44 +145,6 @@ All colors MUST be HSL.
   }
 }
 
-/* Custom utilities */
-.text-gradient-orange {
-  background: linear-gradient(135deg, hsl(24 95% 53%), hsl(20 80% 45%));
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-}
-
-.bg-orange-gradient {
-  background: linear-gradient(135deg, hsl(24 95% 53%), hsl(30 95% 58%));
-}
-
-.bg-warm-gradient {
-  background: linear-gradient(180deg, hsl(24 100% 97%) 0%, hsl(30 80% 95%) 100%);
-}
-
-@layer base {
-  * {
-    @apply border-border;
-  }
-
-  body {
-    @apply bg-background text-foreground;
-  }
-}
-@layer components {
-  .hero-tint {
-    background: linear-gradient(90deg, hsl(var(--primary)) 0%, hsl(var(--primary) / 0.97) 38%, hsl(var(--primary) / 0.35) 100%);
-  }
-  .hero-logo-frame {
-    padding: 12px;
-    border: 1px solid hsl(var(--card) / 0.65);
-    border-radius: 2rem;
-    background: hsl(var(--primary));
-    box-shadow: 0 24px 65px hsl(var(--foreground) / 0.14);
-  }
-  .member-card h3 { font-size: 1.5rem; letter-spacing: -0.03em; }
-}
 @layer base {
   section[id] { scroll-margin-top: 6rem; }
   h1, h2, h3 { letter-spacing: -0.035em; }
@@ -234,36 +196,38 @@ All colors MUST be HSL.
   [data-reveal] { opacity: 1 !important; translate: none !important; }
 }
 
-/* Editorial presentation: open layouts, strong type, restrained detail. */
+/* Shared editorial system across every public page. */
 @layer base {
   body { font-family: 'DM Sans', sans-serif; }
   h1, h2, h3, h4, .font-display { font-family: 'Barlow Condensed', sans-serif; }
 }
 @layer components {
+  .site-container { width: 100%; max-width: 75rem; margin-inline: auto; padding-inline: 1.5rem; }
+  .site-section { padding-block: 5rem; }
+  .site-main { padding-top: 9rem; padding-bottom: 5rem; }
+  .page-heading { margin-bottom: 3rem; padding-bottom: 2rem; border-bottom: 1px solid hsl(var(--border)); }
+  .page-title { font-size: clamp(3.5rem, 7vw, 6rem); font-weight: 700; line-height: 1; margin-bottom: 1rem; }
+  .page-heading p { margin-left: 0; }
+  .section-heading { margin-bottom: 3rem; }
+  .section-label { display: block; font-family: 'Roboto Mono', monospace; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: hsl(var(--muted-foreground)); margin-bottom: 1.5rem; }
+  .section-title { font-size: clamp(3rem, 5vw, 4.5rem); font-weight: 700; line-height: 1.05; margin-bottom: 1.5rem; }
   .editorial-hero { min-height: 760px; }
-  .public-page main { padding-top: 9rem; }
-  .public-page main > .container > div.text-center:first-child {
-    text-align: left; max-width: 72rem; margin-left: auto; margin-right: auto;
-    padding-bottom: 2rem; border-bottom: 1px solid hsl(var(--border));
-  }
-  .public-page main > .container > div.text-center:first-child h1 { font-size: clamp(3.5rem, 7vw, 6rem); line-height: 1; }
-  .public-page main > .container > div.text-center:first-child p { margin-left: 0; }
-  .public-page main > .container > div.text-center:first-child h1 span { color: inherit; }
-  #robot .text-center.mb-16, #contact .text-center.mb-16 { text-align: left; }
-  #robot .text-center.mb-16 p, #contact .text-center.mb-16 p { margin-left: 0; }
-  #robot .rounded-3xl, #robot .rounded-2xl, #contact .rounded-2xl,
-  .public-page main .rounded-3xl, .public-page main .rounded-2xl { border-radius: 4px; box-shadow: none; }
-  #robot .bg-card { background: transparent; padding-left: 0; padding-right: 0; }
-  #robot .bg-card.rounded-3xl { padding: 0; }
-  #robot h2, #contact h2 { font-size: clamp(3rem, 5vw, 4.5rem); }
-  #contact { border-top: 1px solid hsl(var(--border)); background: hsl(var(--background)); }
-  .member-card img { border-radius: 0; }
+  .hero-tint { background: linear-gradient(90deg, hsl(var(--primary)) 0%, hsl(var(--primary) / 0.97) 38%, hsl(var(--primary) / 0.35) 100%); }
+  .feature-list { border-top: 2px solid hsl(var(--primary)); padding-top: 1.25rem; color: hsl(var(--foreground)); }
+  .feature-list h3, .season-intro h3 { font-size: 1.75rem; }
+  .season-stat { border-block: 1px solid hsl(var(--border)); padding-block: 1rem; }
+  .contact-details { border-top: 2px solid hsl(var(--primary)); padding-top: 1.5rem; }
+  .sponsor-panel { max-width: 32rem; border-top: 2px solid hsl(var(--primary)); background: hsl(var(--secondary)); padding: 2rem; }
+  .sponsor-tier { display: flex; flex-direction: column; border-top: 2px solid hsl(var(--primary)); }
   .member-card h3 { font-size: 2rem; }
+  .member-card img { border-radius: 0; }
   .member-card:hover > div:first-child { box-shadow: none; }
   .site-nav { box-shadow: none; }
   @media (max-width: 640px) {
+    .site-container { padding-inline: 1.25rem; }
+    .site-section { padding-block: 3.5rem; }
+    .site-main { padding-top: 7.5rem; padding-bottom: 3.5rem; }
     .editorial-hero { min-height: 690px; }
     .hero-tint { background: hsl(var(--primary) / 0.92); }
-    .public-page main { padding-top: 7.5rem; }
   }
 }

@@ -50,12 +50,12 @@ const Sponsorship = () => {
   return (
     <div className="public-page min-h-screen bg-background text-foreground font-body">
       <Navbar />
-      <main className="pt-24 pb-16">
-        <div className="container mx-auto px-4">
+      <main className="site-main">
+        <div className="site-container">
           {/* Header */}
-          <div className="text-center mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-4">
-              Become a <span className="text-primary">Sponsor</span>
+          <div className="page-heading">
+            <h1 className="page-title">
+              Become a <span>Sponsor</span>
             </h1>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
               Help us build our robot, get to competitions, and keep sharing robotics with others.
@@ -63,15 +63,15 @@ const Sponsorship = () => {
           </div>
           
           <section aria-labelledby="current-sponsors-heading" className="max-w-6xl mx-auto mb-12">
-            <h2 id="current-sponsors-heading" className="text-2xl font-bold text-center mb-6">
+            <h2 id="current-sponsors-heading" className="font-display text-3xl font-bold mb-6">
               Our Sponsors
             </h2>
-            <div className="max-w-md mx-auto bg-card border border-border rounded-2xl p-8 shadow-md text-center">
-              <p className="text-sm font-semibold uppercase tracking-wider text-primary mb-3">In Kind Sponsor</p>
+            <div className="sponsor-panel">
+              <p className="section-label">In Kind Sponsor</p>
               <img
                 src={`https://beyond-pi-website.lovable.app${gobildaLogo.url}`}
                 alt="goBILDA logo"
-                className="w-56 h-24 object-contain mx-auto mb-4"
+                className="w-56 h-24 object-contain mb-4"
               />
               <h3 className="text-3xl font-bold text-foreground mb-4">goBILDA</h3>
               <p className="text-muted-foreground mb-6">Thank you for supporting Beyond Pi!</p>
@@ -86,19 +86,19 @@ const Sponsorship = () => {
           {/* Sponsorship Tiers */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto mb-12">
             {sponsorshipTiers.map((tier, index) => (
-              <div key={index} className="flex flex-col">
+              <div key={index} className="sponsor-tier">
                 {/* Photo Box */}
-                <div className="bg-card rounded-2xl p-8 flex items-center justify-center min-h-[150px]">
-                  <div className="text-center">
-                    <p className="text-3xl font-bold text-primary">{tier.amount}</p>
+                <div className="py-4">
+                  <div className="text-left">
+                    <p className="font-display text-4xl font-bold text-foreground">{tier.amount}</p>
                   </div>
                 </div>
                 
                 {/* Title */}
-                <h3 className="text-xl font-bold text-foreground text-center my-4">{tier.name}</h3>
+                <h3 className="font-display text-2xl font-bold text-foreground mb-4">{tier.name}</h3>
                 
                 {/* Orange Box with Benefits */}
-                <div className="bg-primary rounded-2xl p-6 text-primary-foreground flex-1">
+                <div className="border-t border-border pt-5 text-muted-foreground flex-1">
                   <ul className="space-y-2">
                     {tier.benefits.map((benefit, i) => (
                       <li key={i} className="flex items-start gap-2">
@@ -113,8 +113,8 @@ const Sponsorship = () => {
           </div>
           
           {/* CTA */}
-          <div className="text-center">
-            <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-6 text-lg" asChild>
+          <div className="text-left">
+            <Button size="lg" className="px-8" asChild>
               <a href="mailto:info@beyondpi.org?subject=Sponsorship%20Inquiry">Contact Us to Sponsor</a>
             </Button>
           </div>

@@ -1,17 +1,17 @@
 import robotImage from "@/assets/robot-2026.jpeg.asset.json";
 
 const RobotSection = () => {
-  return <section id="robot" className="py-24 px-4 bg-secondary">
-      <div className="max-w-6xl mx-auto">
+  return <section id="robot" className="site-section bg-secondary">
+      <div className="site-container">
         {/* Section Header */}
-        <div className="text-center mb-16">
-          <span className="text-primary font-semibold text-sm uppercase tracking-wider mb-4 block">
-            Our Creation
+        <div className="section-heading">
+          <span className="section-label">
+            02 / Our robot
           </span>
-          <h2 className="font-display text-4xl md:text-5xl font-bold text-foreground mb-6">
+          <h2 className="section-title">
             Meet Our Robot
           </h2>
-          <p className="text-muted-foreground max-w-2xl mx-auto text-lg">
+          <p className="text-muted-foreground max-w-2xl text-lg">
             Hours of design, building, and testing go into creating our competition robot each season.
           </p>
         </div>
@@ -19,8 +19,8 @@ const RobotSection = () => {
         {/* Robot Display */}
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           {/* Robot Image */}
-          <div className="bg-card rounded-3xl p-8 shadow-lg">
-            <div className="aspect-square rounded-2xl bg-muted flex items-center justify-center overflow-hidden">
+          <div className="robot-photo">
+            <div className="aspect-square bg-muted flex items-center justify-center overflow-hidden">
               <img 
                 src={`https://beyond-pi-website.lovable.app${robotImage.url}`}
                 alt="Beyond Pi #26123 robot for the 2026-2027 season"
@@ -52,11 +52,11 @@ const RobotSection = () => {
               </div>
             </dl>
 
-            <div className="bg-primary rounded-2xl p-6 text-primary-foreground">
+            <div className="feature-list">
               <h3 className="font-display text-xl font-bold mb-2">
                 Key Features
               </h3>
-              <ul className="space-y-2 text-primary-foreground/90">
+              <ul className="space-y-2">
                 <li>• Turret Shooter</li>
                 <li>• Underhand Shooter</li>
                 <li>• PID Drivetrain</li>

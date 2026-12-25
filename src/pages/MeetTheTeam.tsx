@@ -51,12 +51,12 @@ const MeetTheTeam = () => {
   return (
     <div className="public-page min-h-screen bg-background text-foreground font-body">
       <Navbar />
-      <main className="pt-24 pb-16">
-        <div className="container mx-auto px-4">
+      <main className="site-main">
+        <div className="site-container">
           {/* Header */}
-          <div className="text-center mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-4">
-              Meet the <span className="text-primary">Team</span>
+          <div className="page-heading">
+            <h1 className="page-title">
+              Meet the <span>Team</span>
             </h1>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
               The seven students behind Beyond Pi.
@@ -74,7 +74,7 @@ const MeetTheTeam = () => {
                   <img 
                     src={`https://beyond-pi-website.lovable.app${member.image}`} 
                     alt={member.name} 
-                    className="w-full h-full object-cover object-top rounded-xl"
+                    className="w-full h-full object-cover object-top"
                   />
                 ) : undefined}
               />

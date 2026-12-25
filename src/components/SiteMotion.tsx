@@ -10,7 +10,7 @@ const SiteMotion = () => {
     if (preference.matches || !window.IntersectionObserver) return;
 
     const elements = Array.from(document.querySelectorAll<HTMLElement>(
-      "main > .container > .text-center, section[id] > div > .text-center, " +
+      ".page-heading, .section-heading, " +
       ".member-card, main .grid > div, section[id] .grid > div, footer"
     )).filter((element, _, all) => !all.some((parent) => parent !== element && parent.contains(element)));
 

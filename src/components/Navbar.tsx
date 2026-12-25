@@ -47,7 +47,7 @@ const Navbar = () => {
           : "bg-transparent"
       }`}
     >
-      <div className="max-w-6xl mx-auto px-4">
+      <div className="site-container">
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
           <Link 
@@ -59,7 +59,7 @@ const Navbar = () => {
             }}
             className="flex items-center gap-3"
           >
-            <BrandLogo className="w-12 h-12 rounded-lg" />
+            <BrandLogo className="w-12 h-12 rounded-none" />
             <span className={`font-display text-xl font-bold ${showSolidNav ? 'text-foreground' : 'text-primary-foreground'}`}>
               Beyond Pi
             </span>
@@ -126,7 +126,7 @@ const Navbar = () => {
 
         {/* Mobile Menu */}
         {isMobileMenuOpen && (
-          <div className="lg:hidden py-4 bg-card rounded-b-2xl shadow-lg menu-enter">
+          <div className="lg:hidden py-4 bg-card border-t border-border menu-enter">
             <div className="flex flex-col gap-2 px-4">
               {navLinks.map((link) => (
                 link.isSection ? (

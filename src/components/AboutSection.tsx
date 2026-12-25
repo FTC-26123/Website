@@ -2,10 +2,10 @@ import { Link } from "react-router-dom";
 import { ArrowUpRight } from "lucide-react";
 
 const AboutSection = () => (
-  <section id="about" className="py-20 md:py-28 px-6 bg-background">
-    <div className="max-w-6xl mx-auto grid md:grid-cols-[1fr_1.3fr] gap-10 md:gap-20">
+  <section id="about" className="site-section bg-background">
+    <div className="site-container grid md:grid-cols-[1fr_1.3fr] gap-10 md:gap-20">
       <div>
-        <p className="font-mono text-xs uppercase tracking-widest text-muted-foreground mb-6">01 / Our story</p>
+        <p className="section-label">01 / Our story</p>
         <h2 className="font-display text-4xl md:text-6xl font-bold leading-[1.05]">Two FLL teams.<br />One next step.</h2>
       </div>
       <div className="md:pt-10">

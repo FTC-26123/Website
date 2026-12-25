@@ -12,7 +12,7 @@ const HeroSection = () => {
     <section className="editorial-hero relative overflow-hidden bg-primary pt-36 pb-16 lg:pt-44 lg:pb-24">
       <div className="absolute inset-0 bg-cover bg-center" style={{ backgroundImage: `url(${teamHeroImage})` }} />
       <div className="absolute inset-0 hero-tint" />
-      <div className="relative max-w-6xl mx-auto px-6 hero-copy">
+      <div className="relative site-container hero-copy">
         <p className="font-mono text-xs tracking-widest uppercase mb-8">FIRST Tech Challenge / Team 26123</p>
         <h1 className="font-display text-7xl sm:text-8xl lg:text-[10rem] font-bold leading-[0.85] tracking-tight mb-10">Beyond<br />Pi<span className="text-foreground/50">.</span></h1>
         <p className="text-lg md:text-xl max-w-md leading-relaxed mb-8">Seven students. One robot. A new challenge every season. We’re Beyond Pi, an FTC robotics team.</p>
